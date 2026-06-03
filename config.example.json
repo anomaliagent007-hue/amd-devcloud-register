@@ -1,0 +1,11 @@
+{
+  "password": "YourSecurePassword123!",
+  "imap_host": "localhost",
+  "imap_user": "admin@your-domain.com",
+  "imap_password": "your-imap-password",
+  "captcha_key": "YOUR_2CAPTCHA_API_KEY",
+  "email_domain": "your-domain.com",
+  "cloudmail_url": "https://your-cloudmail-domain.com",
+  "cloudmail_admin": "admin@your-domain.com",
+  "cloudmail_password": "your-cloudmail-password"
+}

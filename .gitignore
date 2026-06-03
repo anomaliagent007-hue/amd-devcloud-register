@@ -1,0 +1,6 @@
+config.json
+success.txt
+screenshots/
+__pycache__/
+*.pyc
+*.log
